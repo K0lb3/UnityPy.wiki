@@ -55,7 +55,8 @@ This class is the class type of the object stored with the ``MonoBehaviour`` obj
 
 As Python can't directly interact with C#/Mono libraries, it's necessary to get the type tree nodes in another way than done by Unity itself.
 
-One way for this is using TypeTreeGenerator](https://github.com/K0lb3/TypeTreeGenerator) to dump all type tree nodes to a .json, which UnityPy can then use.
+One way for this is using [TypeTreeGenerator](https://github.com/K0lb3/TypeTreeGenerator) to dump all type tree nodes to a .json, which UnityPy can then use to get the nodes required for reading instance stored in a ``MonoBehaviour`` object.
+
 ```python
 # 0. load the .json holding the type tree nodes
 ASSEMBLY = json.load(open("assembly-csharp.json", "rt", encoding="utf8"))
