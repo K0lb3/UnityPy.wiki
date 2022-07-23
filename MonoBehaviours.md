@@ -42,7 +42,13 @@ it simply points to a specific class within an Assembly and is; therefore, **use
 
 And that's already everything about the ``MonoBehaviour`` object type.
 
+You may now ask, but what about the derived classes I want to parse?
+Let's talk about that next.
+
 
 ## Reading
+
+As explained in Background, all ``MonoBehaviour`` objects refer to a ``MonoScript`` object, which in turn refers to a class within an assembly.
+This class is the class type of the object stored with the ``MonoBehaviour`` object.
 
 ## Editing
